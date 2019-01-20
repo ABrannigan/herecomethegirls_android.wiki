@@ -53,19 +53,19 @@ The mobile application will need to communicate with both PubNub which in turn c
 
 The device will communicate with PubNub in order to post and read messages that will be available to all devices within the group. This functionality will be displayed in a message board view on the device.
 
-Since this application is not data-centric there is no need to store much data so the need for a data base is circumvented as and data that needs to be stored can be done so using PubNub and locally.
+Since this application is not data-centric there is no need to store much data so the need for a database is circumvented as and data that needs to be stored can be done so using PubNub and locally.
 
 # **Design Considerations**
 
-## **Assumptions****    
+## **Assumptions**
 
-The main assumption of this application is that the app will be running on a device with sufficient hardware resources to run the app. Also it is assumed the device is running a minimum android SDK version 21. If the assumption made are not the case the app may run slow or may not run at all.
+The main assumption of this application is that the app will be running on a device with sufficient hardware resources to run the app. Also, it is assumed the device is running a minimum Android SDK version 21. If the assumption made is not the case the app may run slow or may not run at all.
 
 ## **Constraints**
 
-The application is constrained by the device internet connection as without sufficient connection the app will not be able to send or receive messages furthermore without internet connection the app will be unable to view location data.
+The application is constrained by the device internet connection as without sufficient connection the app will not be able to send or receive messages furthermore without an internet connection the app will be unable to view location data.
 
-Another Constraint of the app is the reliance on the built in GPS signal low signal can have a significant effect on location accuracy.
+Another Constraint of the app is the reliance on the built-in GPS signal low signal can have a significant effect on location accuracy.
 
 The app runs on a mobile device which provides its own set of constraints to be considered such as smaller screen size, one screen appears at a time, shorter battery life, slower processor and less memory.
 
@@ -73,7 +73,7 @@ The app runs on a mobile device which provides its own set of constraints to be 
 
 # **Design**
 
-This section gives an overview of the entire system through the use of the Class Diagram [(Figure 1)] and the System Activity Model (Figure 2) outlined in (Section 3.1). Although class diagrams are generally considered low level view it is appropriate in this case to show all attributes, operations and constraints of the system as a whole. The activity model (Figure 2) depicts the overall control flow of the system and its processes. A low level view of the system is given in (Section 3.2) with the use of sequence diagrams showing interactions between objects and Activity Diagrams to further illustrate control flow based on Use Cases.
+This section gives an overview of the entire system through the use of the Class Diagram [(Figure 1)] and the System Activity Model (Figure 2) outlined in (Section 3.1). Although class diagrams are generally considered low-level view it is appropriate in this case to show all attributes, operations, and constraints of the system as a whole. The activity model (Figure 2) depicts the overall control flow of the system and its processes. A low-level view of the system is given in (Section 3.2) with the use of sequence diagrams showing interactions between objects and Activity Diagrams to further illustrate control flow based on Use Cases.
 
 ## **System view**
 
