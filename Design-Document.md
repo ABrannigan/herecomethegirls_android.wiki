@@ -1,7 +1,7 @@
 
 ## **Introduction**
 
-This section of the document provides an overview of what is included in the following sections. Also the purpose and scope are outlined along with an overview of the system. The next part of this document [(Section 2)](../../C:%5CUsers%5Cadam%5CDesktop%5Ccollege%5CBSc%20IT%20tallaght%5CProjectReport_X00116818.docx#_Design_Considerations) describes the assumptions and constrains of the system and the system environment. A high to low level view of the system is given in [(Section 3)](../../C:%5CUsers%5Cadam%5CDesktop%5Ccollege%5CBSc%20IT%20tallaght%5CProjectReport_X00116818.docx#_Design) with the use of UML modelling. This section also includes basic UI design. The test strategy for the application is laid out In [(Section 4)](../../C:%5CUsers%5Cadam%5CDesktop%5Ccollege%5CBSc%20IT%20tallaght%5CProjectReport_X00116818.docx#_Test_Strategy) .
+This section of the document provides an overview of what is included in the following sections. Also the purpose and scope are outlined along with an overview of the system. The next part of this document (Section 2) describes the assumptions and constraints of the system and the system environment. A high to a low-level view of the system is given in (Section 3) with the use of UML modeling. This section also includes basic UI design. The test strategy for the application is laid out In (Section 4).
 
 ## **Purpose**
 
@@ -100,10 +100,15 @@ This section gives an overview of the entire system through the use of the Class
 ![fig10](https://github.com/ABrannigan/herecomethegirls_android/blob/master/dfig10.png)
 ### **UI Design****       
 
-#### **1**** ST **** Iteration**
+#### **1 st Iteration**
 
-	image
-	
-	image
+![](https://github.com/ABrannigan/herecomethegirls_android/blob/master/ui-it1a.JPG)
+
+![](https://github.com/ABrannigan/herecomethegirls_android/blob/master/ui-it1b.JPG)
+
 
 #### **2nd Iteration**
+
+![](https://github.com/ABrannigan/herecomethegirls_android/blob/master/ui-it2a.JPG)
+
+![](https://github.com/ABrannigan/herecomethegirls_android/blob/master/ui-it2b.JPG)
