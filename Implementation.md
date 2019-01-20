@@ -47,7 +47,7 @@ When the button is clicked it invokes the onInviteClicked method which launches 
 When send invite button is clicked firebase handles the sending of invites.
 Once the message is received by the new user they can follow the link download the app create a username and join the group by using the group key.
 
-![invite](https://github.com/ABrannigan/herecomethegirls_android/blob/master/invite.JPG)
+![invite](https://github.com/ABrannigan/herecomethegirls_android/blob/master/invite.jpg)
 
 
 6.4.2	Iteration 5
