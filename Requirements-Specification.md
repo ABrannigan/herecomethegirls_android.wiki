@@ -164,7 +164,8 @@ Figure 2
 
 3.2.1  Use Case 1
 
-| Use Case Description  || --- |
+|     || Use Case Description  |
+| --- || --- |
 | **Use Case:** | Sign-Up |
 | **Actor (s):** | User |
 | **Goal:** | Create a user account   |
