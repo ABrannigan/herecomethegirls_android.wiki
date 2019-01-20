@@ -1,4 +1,5 @@
 # Executive Summary
+# An Android Real-Time Group Location App for Hen Parties
 ## 1.1	Background
 In recent years the hen/bachelorette party has grown from a night out with the girls to a full blown weekend away and in some cases a mini holiday abroad. When we consider that (CentralStatisticsOffice, 2016) 44% of women are worried about becoming a victim of crime coupled with the uncertainty of being in unfamiliar surroundings we, can see how it is massively important for the group to be able to stick together .This is something that women have instinctively been doing for years, although with the consumption of alcohol is added to the mix it can become difficult to keep track of everyone, especially in large groups .
 ## 1.2	Aims
