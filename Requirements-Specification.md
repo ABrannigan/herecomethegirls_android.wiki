@@ -157,16 +157,17 @@ The main assumption of this application is that the app will be running on a dev
  **Iteration 1**
 
 Figure 1
-
+![Figure1]( herecomethegirls_android/fig1.png       )
 
 
  **Iteration 2**
 
 Figure 2
+![Figure2]( herecomethegirls_android/fig2.png       )
 
 #### 3.2.1  Use Case 1
 
-Use Case Description
+**Use Case Description**
 
 **Use Case :** Sign-Up 
 
@@ -188,21 +189,25 @@ Use Case Description
 
 #### 3.2.2 Use Case 2
 
-| Use Case Description  |
-| --- |
-| **Use Case:** | Locate Friends |
-| **Actor (s):** | User / PubNub  / Google maps |
-| **Goal:** | Find Location-Friends-Hotel |
-| **Overview:** | The user can check the group location in relation to their own location also can get directions back to where they are staying an address that would be created in sign up  |
-| **Successful Scenario:** |
+**Use Case Description**
+
+**Use Case :** Locate Friends
+
+**Actor (s) :** User / PubNub  / Google maps
+
+**Goal :** Find Location-Friends-Hotel
+
+**Overview :** The user can check the group location in relation to their own location also can get directions back to where they are staying an address that would be created in sign up
+
+**Successful Scenario :**
 1. User clicks map button
 2. System checks location
 3. System returns location to user using pubnub &amp; google maps
 4. System returns groups location \&lt;extension point: user wants to return to hotel\&gt;
 5. User clicks find hotel button
 6. System provides directions to hotel
-  |
-| **Alternative Scenario (s)** |
+ 
+**Alternative Scenario (s)** 
 1. User clicks map button
 2. No signal System cannot check location
 3. System informs user of issue
@@ -214,33 +219,40 @@ Use Case Description
 
 #### 3.2.3 Use Case 3
 
-| Use Case Description  |
-| --- |
-| **Use Case:** | Chat |
-| **Actor (s):** | User / PubNub |
-| **Goal:** | Send SOS message to the group  |
-| **Overview:** | User in need of help clicks SOS button the system will send a group wide message where they can locate the SOS sender through the app  |
-| **Successful Scenario:** |
+**Use Case Description**
+
+**Use Case :** Chat 
+
+**Actor (s) :** User / PubNub
+**Goal :** Send SOS message to the group
+
+**Overview :** User in need of help clicks SOS button the system will send a group wide message where they can locate the SOS sender through the app
+
+**Successful Scenario:**
 1. User clicks chat button
 2. User brought to Chat message board
 3. User Enters message and presses send
 4. System sends message through pub nub channel to the group
 5. Group receives message
-   |
-| **Alternative Scenario (s)** |
+ 
+**Alternative Scenario (s)**
 1. No signal message not sent
 2. System keeps trying to send message until successful (last known location)
  |
 
 #### 3.2.4 Use Case 4
 
-| Use Case Description  |
-| --- |
-| **Use Case:** | Create Group |
-| **Actor (s):** | User / PubNub |
-| **Goal:** | To create a group and add friends  |
-| **Overview:** | User can search for and invite friends to join the group   |
-| **Successful Scenario:** |
+**Use Case Description** 
+
+**Use Case :** Create Group
+
+**Actor (s) :** User / PubNub
+
+**Goal:** To create a group and add friends
+
+**Overview:** User can search for and invite friends to join the group
+
+**Successful Scenario:**
 1. user clicks the create group button in the
 2. System displays window to create group
 3. User  enters in group details and clicks create button
@@ -251,15 +263,17 @@ Use Case Description
 8. User clicks checkbox for the users they want to add
 9. user  clicks the add/remove button
 10. user is added
- |
-| **Alternative Scenario (s)** |   |
+
+**Alternative Scenario (s)**
 
 ### 3.3 Class Diagram
 
  **Iteration 1**
 
 Figure 3
+![Figure3]( herecomethegirls_android/fig3.png       )
 
 **Iteration 2**
 
 Figure 4
+![Figure4]( herecomethegirls_android/fig4.png       )
