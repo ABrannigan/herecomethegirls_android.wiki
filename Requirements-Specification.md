@@ -164,12 +164,11 @@ Figure 2
 
 3.2.1  Use Case 1
 
-| Use Case Description  |
-| --- |
+| Use Case Description  || --- |
 | **Use Case:** | Sign-Up |
 | **Actor (s):** | User |
 | **Goal:** | Create a user account   |
-| **Overview:** | Allow the user to register an account with their details to enable login and store relevant Information  |
+| **Overview:** | Allow the user to register an account with their details to enable login and store relevant Information |
 | **Successful Scenario:** |
 1. User enters the required information
 2. System validates information is correct
