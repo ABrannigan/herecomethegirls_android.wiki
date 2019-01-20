@@ -1,3 +1,23 @@
+#Design Document
+
+## Table of contents
+* Introduction
+* Purpose
+* Scope
+* Overview of the system
+* Design Considerations
+* Assumptions
+* Constraints
+* Design
+* System view
+* Class Diagram
+* Activity Model
+* Low level Design
+* Sign In Diagrams
+* Create Group Diagrams
+* Locate Diagrams
+* Chat Diagram
+* UI Design
 
 ## **Introduction**
 
