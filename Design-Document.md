@@ -41,7 +41,7 @@ The app runs on a mobile device which provides its own set of constraints to be 
 
 # **Design**
 
-This section gives an overview of the entire system through the use of the Class Diagram [(Figure 1)](../../C:%5CUsers%5Cadam%5CDesktop%5Ccollege%5CBSc%20IT%20tallaght%5CProjectReport_X00116818.docx#_Class_Diagram) and the System Activity Model [(Figure 2)](../../C:%5CUsers%5Cadam%5CDesktop%5Ccollege%5CBSc%20IT%20tallaght%5CProjectReport_X00116818.docx#_Activity_Model) outlined in (Section 3.1). Although class diagrams are generally considered low level view it is appropriate in this case to show all attributes, operations and constraints of the system as a whole. The activity model [(Figure 2)](../../C:%5CUsers%5Cadam%5CDesktop%5Ccollege%5CBSc%20IT%20tallaght%5CProjectReport_X00116818.docx#_Activity_Model) depicts the overall control flow of the system and its processes. A low level view of the system is given in [(Section 3.2)](../../C:%5CUsers%5Cadam%5CDesktop%5Ccollege%5CBSc%20IT%20tallaght%5CProjectReport_X00116818.docx#_Low_level_Design) with the use of sequence diagrams showing interactions between objects and Activity Diagrams to further illustrate control flow based on Use Cases.
+This section gives an overview of the entire system through the use of the Class Diagram [(Figure 1)] and the System Activity Model (Figure 2) outlined in (Section 3.1). Although class diagrams are generally considered low level view it is appropriate in this case to show all attributes, operations and constraints of the system as a whole. The activity model (Figure 2) depicts the overall control flow of the system and its processes. A low level view of the system is given in (Section 3.2) with the use of sequence diagrams showing interactions between objects and Activity Diagrams to further illustrate control flow based on Use Cases.
 
 ## **System view**
 
@@ -50,14 +50,13 @@ This section gives an overview of the entire system through the use of the Class
 
 
 **Figure**  **1**
-
-image
+![fig1](https://github.com/ABrannigan/herecomethegirls_android/blob/master/dfig1.png)
 
 ### **Activity Model**
 
 **Figure**  **2**
 
-image
+![fig2](https://github.com/ABrannigan/herecomethegirls_android/blob/master/dfig2.png)
 
 ## **Low level Design**
 
@@ -65,41 +64,40 @@ image
 
 **Figure**  **3**
 
-	image
+![fig3](https://github.com/ABrannigan/herecomethegirls_android/blob/master/dfig3.png)
 	
 **Figure**  **4**
 
-	image
+![fig4](https://github.com/ABrannigan/herecomethegirls_android/blob/master/dfig4.png)
 	
 ### **Create Group Diagrams**
 
 **Figure**  **5**
 
-	image
+![fig5](https://github.com/ABrannigan/herecomethegirls_android/blob/master/dfig5.png)
 	
 **Figure**  **6**
 
-	image
+![fig6](https://github.com/ABrannigan/herecomethegirls_android/blob/master/dfig6.png)
 	
 ### **Locate Diagrams**
 
 **Figure**  **7**
 
-	image
+![fig7](https://github.com/ABrannigan/herecomethegirls_android/blob/master/dfig7.png)
 	
 **Figure**  **8**
 
-	image
+![fig8](https://github.com/ABrannigan/herecomethegirls_android/blob/master/dfig8.png)
 
 ### **Chat Diagrams**
 
 **Figure**  **9**
 
-	image
+![fig9](https://github.com/ABrannigan/herecomethegirls_android/blob/master/dfig9.png)
 	
 **Figure**  **10**
-
-	image
+![fig10](https://github.com/ABrannigan/herecomethegirls_android/blob/master/dfig10.png)
 ### **UI Design****       
 
 #### **1**** ST **** Iteration**
