@@ -7,56 +7,31 @@ Author Name:        Adam Brannigan
 
 ## Table of contents
 
-1        Introduction
+1 Introduction
 
-1.1        Purpose
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1  Purpose
 
-1.2        Scope
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.2 Scope
 
-1.3        Interview Questions
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.3 Interview Questions
 
-1.4        Findings
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.4 Findings
 
-1.5        Overview of the system
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.5 Overview of the system
 
-2        User Requirements
+2 User Requirements
 
-2.1        User Characteristics
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.1 User Characteristics
 
-2.2        Constraints
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2 Constraints
 
-2.3        Assumptions and Dependencies
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.3 Assumptions and Dependencies
 
-3        Specific Requirements
+3 Specific Requirements
 
-3.1        External Actor Descriptions
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1 External Actor Descriptions
 
-3.1.1        Human Actors
-
-3.1.2        Hardware Actors
-
-3.1.3        Software System Actors
-
-3.2        Use Case Diagram
-
-3.2.1        Use Case 1
-
-3.2.2        Use Case 2
-
-3.2.3        Use Case 3
-
-3.2.4        Use Case 4
-
-3.3        Class Diagram
-
-Figure 1
-
-Figure 2
-
-Figure 3
-
-Figure 4
-
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.3 Class Diagram
 
 ## 1. Introduction
 
@@ -157,15 +132,19 @@ The main assumption of this application is that the app will be running on a dev
  **Iteration 1**
 
 Figure 1
-![Figure1]( herecomethegirls_android/fig1.png       )
+
+![Figure1]( https://github.com/ABrannigan/herecomethegirls_android/blob/master/fig1.png )
 
 
  **Iteration 2**
 
 Figure 2
-![Figure2]( herecomethegirls_android/fig2.png       )
+
+![Figure2]( https://github.com/ABrannigan/herecomethegirls_android/blob/master/fig2.png      )
 
 #### 3.2.1  Use Case 1
+
+***
 
 **Use Case Description**
 
@@ -182,12 +161,16 @@ Figure 2
 3. System stores the information in PUBNUB
 4. System notifies user account has been created
 
-| **Alternative Scenario (s)** |
+**Alternative Scenario (s)**
 1. System validation returns information entered is incorrect
 2. System prompts user to re-enter info or cancel
- |
+
+***
+ 
 
 #### 3.2.2 Use Case 2
+
+***
 
 **Use Case Description**
 
@@ -215,9 +198,14 @@ Figure 2
 1. User clicks map button
 2. Gps turned off System cannot check location
 3. System informs user of issue prompts to turn on gps then continues step 2
- |
+ 
+***
+
 
 #### 3.2.3 Use Case 3
+
+***
+
 
 **Use Case Description**
 
@@ -238,9 +226,13 @@ Figure 2
 **Alternative Scenario (s)**
 1. No signal message not sent
 2. System keeps trying to send message until successful (last known location)
- |
+
+***
+
 
 #### 3.2.4 Use Case 4
+
+***
 
 **Use Case Description** 
 
@@ -266,14 +258,16 @@ Figure 2
 
 **Alternative Scenario (s)**
 
+***
+
 ### 3.3 Class Diagram
 
  **Iteration 1**
 
 Figure 3
-![Figure3]( herecomethegirls_android/fig3.png       )
+![Figure3]( https://github.com/ABrannigan/herecomethegirls_android/blob/master/fig3.png       )
 
 **Iteration 2**
 
 Figure 4
-![Figure4]( herecomethegirls_android/fig4.png       )
+![Figure4]( https://github.com/ABrannigan/herecomethegirls_android/blob/master/fig4.png )
