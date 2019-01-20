@@ -1,5 +1,5 @@
 # Design Document
-
+# An Android Real-Time Group Location App for Hen Parties
 ## Table of contents
 * Introduction
 * Purpose
